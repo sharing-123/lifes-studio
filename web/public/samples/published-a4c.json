@@ -1,0 +1,15 @@
+{
+  "title": "Published A4C teaching video, post-pericardiocentesis",
+  "authors": "Tomaž Marš, Helena Mikolavčič, Barbara Salobir, Matej Podbregar (2010), Additional file 4",
+  "source": "https://doi.org/10.1186/1476-7120-8-27",
+  "supplement": "Additional file 4",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "changes": "Publisher 512x288 transcode cropped x125:425,y28:258 and padded to 300x300; converted to MJPEG AVI; all 476 frames and original 25 fps retained.",
+  "frame_count": 476,
+  "fps": 25.0,
+  "duration_seconds": 19.04,
+  "sha256": "0834f82e0fb96d543d493714dbe01be166f7f52dd9f6787dc73c83b81f49647f",
+  "caveat": "Published abnormal case with chamber labels. Demonstration of code execution, not an independent validation dataset or a normal control.",
+  "clinical_validation": false
+}

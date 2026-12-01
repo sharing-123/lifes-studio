@@ -1,0 +1,13 @@
+{
+	admin off
+}
+
+{$SITE_ADDRESS} {
+	basic_auth {
+		import /etc/caddy/users
+	}
+	header Strict-Transport-Security "max-age=31536000"
+	reverse_proxy app:8010 {
+		header_up -Authorization
+	}
+}

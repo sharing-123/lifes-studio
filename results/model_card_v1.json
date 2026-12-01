@@ -1,0 +1,1057 @@
+{
+ "ef_calibration": {
+  "biplane": [
+   0.9641,
+   -6.27184
+  ],
+  "A4C": [
+   0.82604,
+   2.57385
+  ],
+  "A2C": [
+   0.82005,
+   0.02423
+  ]
+ },
+ "primary_cutoff": "<50%",
+ "end_to_end": {
+  "n": 50,
+  "mae": {
+   "value": 4.27025,
+   "low": 3.36095,
+   "high": 5.28089
+  },
+  "bias": {
+   "value": 0.1389,
+   "low": -1.28484,
+   "high": 1.69257
+  },
+  "r": {
+   "value": 0.89497,
+   "low": 0.80771,
+   "high": 0.94534
+  },
+  "detection": [
+   {
+    "cutoff": "\u226440%",
+    "positives": 16,
+    "negatives": 34,
+    "metrics": {
+     "accuracy": {
+      "value": 0.9,
+      "low": 0.82,
+      "high": 0.98
+     },
+     "recall": {
+      "value": 0.75,
+      "low": 0.5,
+      "high": 0.94444
+     },
+     "specificity": {
+      "value": 0.97059,
+      "low": 0.90323,
+      "high": 1.0
+     },
+     "precision": {
+      "value": 0.92308,
+      "low": 0.75,
+      "high": 1.0
+     },
+     "f1": {
+      "value": 0.82759,
+      "low": 0.63158,
+      "high": 0.96
+     },
+     "auroc": {
+      "value": 0.94301,
+      "low": 0.86096,
+      "high": 0.99781
+     }
+    },
+    "confusion": {
+     "tp": 12,
+     "fp": 1,
+     "tn": 33,
+     "fn": 4
+    },
+    "roc": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0625
+     ],
+     [
+      0.0,
+      0.6875
+     ],
+     [
+      0.0294,
+      0.6875
+     ],
+     [
+      0.0294,
+      0.8125
+     ],
+     [
+      0.1471,
+      0.8125
+     ],
+     [
+      0.1471,
+      0.875
+     ],
+     [
+      0.2059,
+      0.875
+     ],
+     [
+      0.2059,
+      0.9375
+     ],
+     [
+      0.5,
+      0.9375
+     ],
+     [
+      0.5,
+      1.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "cutoff": "<45%",
+    "positives": 21,
+    "negatives": 29,
+    "metrics": {
+     "accuracy": {
+      "value": 0.82,
+      "low": 0.7,
+      "high": 0.92
+     },
+     "recall": {
+      "value": 0.90476,
+      "low": 0.75975,
+      "high": 1.0
+     },
+     "specificity": {
+      "value": 0.75862,
+      "low": 0.59255,
+      "high": 0.90632
+     },
+     "precision": {
+      "value": 0.73077,
+      "low": 0.53571,
+      "high": 0.88889
+     },
+     "f1": {
+      "value": 0.80851,
+      "low": 0.66667,
+      "high": 0.90476
+     },
+     "auroc": {
+      "value": 0.94417,
+      "low": 0.88013,
+      "high": 0.992
+     }
+    },
+    "confusion": {
+     "tp": 19,
+     "fp": 7,
+     "tn": 22,
+     "fn": 2
+    },
+    "roc": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0476
+     ],
+     [
+      0.0,
+      0.7619
+     ],
+     [
+      0.069,
+      0.7619
+     ],
+     [
+      0.069,
+      0.8095
+     ],
+     [
+      0.1379,
+      0.8095
+     ],
+     [
+      0.1379,
+      0.8571
+     ],
+     [
+      0.2414,
+      0.8571
+     ],
+     [
+      0.2414,
+      0.9048
+     ],
+     [
+      0.3103,
+      0.9048
+     ],
+     [
+      0.3103,
+      0.9524
+     ],
+     [
+      0.4138,
+      0.9524
+     ],
+     [
+      0.4138,
+      1.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "cutoff": "<50%",
+    "positives": 31,
+    "negatives": 19,
+    "metrics": {
+     "accuracy": {
+      "value": 0.84,
+      "low": 0.72,
+      "high": 0.94
+     },
+     "recall": {
+      "value": 0.90323,
+      "low": 0.79157,
+      "high": 1.0
+     },
+     "specificity": {
+      "value": 0.73684,
+      "low": 0.53333,
+      "high": 0.93344
+     },
+     "precision": {
+      "value": 0.84848,
+      "low": 0.71429,
+      "high": 0.96774
+     },
+     "f1": {
+      "value": 0.875,
+      "low": 0.7761,
+      "high": 0.94873
+     },
+     "auroc": {
+      "value": 0.91002,
+      "low": 0.81075,
+      "high": 0.97624
+     }
+    },
+    "confusion": {
+     "tp": 28,
+     "fp": 5,
+     "tn": 14,
+     "fn": 3
+    },
+    "roc": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0323
+     ],
+     [
+      0.0,
+      0.5161
+     ],
+     [
+      0.1053,
+      0.5161
+     ],
+     [
+      0.1053,
+      0.7097
+     ],
+     [
+      0.1579,
+      0.7097
+     ],
+     [
+      0.1579,
+      0.8387
+     ],
+     [
+      0.2105,
+      0.8387
+     ],
+     [
+      0.2105,
+      0.871
+     ],
+     [
+      0.2632,
+      0.871
+     ],
+     [
+      0.2632,
+      0.9032
+     ],
+     [
+      0.3158,
+      0.9032
+     ],
+     [
+      0.3158,
+      0.9355
+     ],
+     [
+      0.3684,
+      0.9355
+     ],
+     [
+      0.3684,
+      1.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   }
+  ]
+ },
+ "name": "LIFES-CAMUS research ensemble v1",
+ "trained": "2026-11-30T21:47:20+00:00",
+ "dataset": "CAMUS (Leclerc et al., IEEE TMI 2019, doi:10.1109/TMI.2019.2900516), CC BY-NC-SA 4.0",
+ "split": {
+  "training": 400,
+  "validation": 50,
+  "testing": 50
+ },
+ "models": [
+  {
+   "file": "efficientnet-b0-s23.onnx",
+   "encoder": "efficientnet-b0",
+   "seed": 23,
+   "epoch": 21,
+   "validation_dice": [
+    0.9405257701873779,
+    0.8812060356140137,
+    0.9145216345787048
+   ],
+   "sha256": "0c3cd0add58cd5ae9e43841ee8a2befed9c31b8921458e67aec76318c290f5c2"
+  },
+  {
+   "file": "resnet18-s7.onnx",
+   "encoder": "resnet18",
+   "seed": 7,
+   "epoch": 25,
+   "validation_dice": [
+    0.9436001777648926,
+    0.8882762789726257,
+    0.9152951240539551
+   ],
+   "sha256": "07465f5e502b619b238cd5f15aa2541869ce2049e5ea97719ccdaa8769d57bcc"
+  },
+  {
+   "file": "resnet34-s11.onnx",
+   "encoder": "resnet34",
+   "seed": 11,
+   "epoch": 17,
+   "validation_dice": [
+    0.9433746337890625,
+    0.8881271481513977,
+    0.9188024401664734
+   ],
+   "sha256": "23d010b24a4b366e76be3b5ccac8a16c2c3846cb32a9e23941457ae29248df90"
+  }
+ ],
+ "segmentation": {
+  "lv": {
+   "dice": {
+    "value": 0.94266,
+    "low": 0.93609,
+    "high": 0.94809
+   },
+   "iou": {
+    "value": 0.8932,
+    "low": 0.88289,
+    "high": 0.90258
+   },
+   "precision": {
+    "value": 0.94385,
+    "low": 0.93328,
+    "high": 0.95261
+   },
+   "recall": {
+    "value": 0.94468,
+    "low": 0.93796,
+    "high": 0.95138
+   },
+   "accuracy": {
+    "value": 0.99212,
+    "low": 0.99107,
+    "high": 0.99314
+   }
+  },
+  "myo": {
+   "dice": {
+    "value": 0.88981,
+    "low": 0.88236,
+    "high": 0.89662
+   },
+   "iou": {
+    "value": 0.80345,
+    "low": 0.79191,
+    "high": 0.81421
+   },
+   "precision": {
+    "value": 0.88651,
+    "low": 0.8767,
+    "high": 0.89603
+   },
+   "recall": {
+    "value": 0.89717,
+    "low": 0.8875,
+    "high": 0.90594
+   },
+   "accuracy": {
+    "value": 0.98119,
+    "low": 0.97878,
+    "high": 0.9834
+   }
+  },
+  "la": {
+   "dice": {
+    "value": 0.92206,
+    "low": 0.91377,
+    "high": 0.92953
+   },
+   "iou": {
+    "value": 0.85857,
+    "low": 0.8449,
+    "high": 0.87092
+   },
+   "precision": {
+    "value": 0.94909,
+    "low": 0.93566,
+    "high": 0.9605
+   },
+   "recall": {
+    "value": 0.90281,
+    "low": 0.89174,
+    "high": 0.91371
+   },
+   "accuracy": {
+    "value": 0.99367,
+    "low": 0.99285,
+    "high": 0.99442
+   }
+  }
+ },
+ "view": {
+  "accuracy": {
+   "value": 0.985,
+   "low": 0.965,
+   "high": 1.0
+  },
+  "recall": {
+   "value": 0.98,
+   "low": 0.95,
+   "high": 1.0
+  },
+  "precision": {
+   "value": 0.9899,
+   "low": 0.9697,
+   "high": 1.0
+  },
+  "f1": {
+   "value": 0.98492,
+   "low": 0.96482,
+   "high": 1.0
+  },
+  "auroc": {
+   "value": 0.9994,
+   "low": 0.9976,
+   "high": 1.0
+  }
+ },
+ "ef": {
+  "mae": {
+   "value": 4.93116,
+   "low": 3.55735,
+   "high": 7.02295
+  },
+  "bias": {
+   "value": -1.84234,
+   "low": -4.17061,
+   "high": 0.10369
+  },
+  "r": {
+   "value": 0.81481,
+   "low": 0.59229,
+   "high": 0.94865
+  },
+  "loa": [
+   -17.08,
+   13.39
+  ],
+  "pairs": [
+   [
+    40.0,
+    38.64
+   ],
+   [
+    38.0,
+    33.2
+   ],
+   [
+    29.0,
+    28.14
+   ],
+   [
+    5.0,
+    3.19
+   ],
+   [
+    38.0,
+    38.33
+   ],
+   [
+    69.0,
+    68.65
+   ],
+   [
+    26.0,
+    19.0
+   ],
+   [
+    64.0,
+    53.5
+   ],
+   [
+    58.0,
+    57.23
+   ],
+   [
+    60.0,
+    58.67
+   ],
+   [
+    42.0,
+    40.52
+   ],
+   [
+    45.0,
+    47.19
+   ],
+   [
+    39.0,
+    42.73
+   ],
+   [
+    44.0,
+    37.76
+   ],
+   [
+    52.0,
+    50.09
+   ],
+   [
+    50.0,
+    7.76
+   ],
+   [
+    20.0,
+    15.01
+   ],
+   [
+    53.0,
+    56.34
+   ],
+   [
+    48.0,
+    52.91
+   ],
+   [
+    52.0,
+    53.64
+   ],
+   [
+    57.0,
+    48.92
+   ],
+   [
+    38.0,
+    28.98
+   ],
+   [
+    46.0,
+    49.25
+   ],
+   [
+    60.0,
+    55.53
+   ],
+   [
+    52.0,
+    57.03
+   ],
+   [
+    39.0,
+    35.52
+   ],
+   [
+    45.0,
+    38.21
+   ],
+   [
+    44.0,
+    43.49
+   ],
+   [
+    55.0,
+    54.16
+   ],
+   [
+    36.0,
+    32.92
+   ],
+   [
+    53.0,
+    47.62
+   ],
+   [
+    32.0,
+    36.89
+   ],
+   [
+    30.0,
+    43.78
+   ],
+   [
+    50.0,
+    43.73
+   ],
+   [
+    55.0,
+    52.83
+   ],
+   [
+    48.0,
+    50.46
+   ],
+   [
+    50.0,
+    43.37
+   ],
+   [
+    56.0,
+    60.44
+   ],
+   [
+    43.0,
+    41.51
+   ],
+   [
+    46.0,
+    50.67
+   ],
+   [
+    46.0,
+    45.62
+   ],
+   [
+    52.0,
+    48.93
+   ],
+   [
+    46.0,
+    40.9
+   ],
+   [
+    41.0,
+    46.86
+   ],
+   [
+    67.0,
+    56.61
+   ],
+   [
+    26.0,
+    30.23
+   ],
+   [
+    49.0,
+    44.09
+   ],
+   [
+    26.0,
+    38.49
+   ],
+   [
+    46.0,
+    45.43
+   ],
+   [
+    30.0,
+    28.94
+   ]
+  ]
+ },
+ "detection": [
+  {
+   "cutoff": "\u226440%",
+   "positives": 16,
+   "negatives": 34,
+   "metrics": {
+    "accuracy": {
+     "value": 0.9,
+     "low": 0.8195,
+     "high": 0.98
+    },
+    "recall": {
+     "value": 0.875,
+     "low": 0.6875,
+     "high": 1.0
+    },
+    "specificity": {
+     "value": 0.91176,
+     "low": 0.8,
+     "high": 1.0
+    },
+    "precision": {
+     "value": 0.82353,
+     "low": 0.625,
+     "high": 1.0
+    },
+    "f1": {
+     "value": 0.84848,
+     "low": 0.68966,
+     "high": 0.96774
+    },
+    "auroc": {
+     "value": 0.9375,
+     "low": 0.85937,
+     "high": 0.99187
+    }
+   },
+   "confusion": {
+    "tp": 14,
+    "fp": 3,
+    "tn": 31,
+    "fn": 2
+   },
+   "roc": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0625
+    ],
+    [
+     0.0294,
+     0.0625
+    ],
+    [
+     0.0294,
+     0.6875
+    ],
+    [
+     0.0882,
+     0.6875
+    ],
+    [
+     0.0882,
+     0.875
+    ],
+    [
+     0.1765,
+     0.875
+    ],
+    [
+     0.1765,
+     0.9375
+    ],
+    [
+     0.2647,
+     0.9375
+    ],
+    [
+     0.2647,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "cutoff": "<45%",
+   "positives": 21,
+   "negatives": 29,
+   "metrics": {
+    "accuracy": {
+     "value": 0.86,
+     "low": 0.76,
+     "high": 0.94
+    },
+    "recall": {
+     "value": 0.95238,
+     "low": 0.84211,
+     "high": 1.0
+    },
+    "specificity": {
+     "value": 0.7931,
+     "low": 0.64286,
+     "high": 0.93333
+    },
+    "precision": {
+     "value": 0.76923,
+     "low": 0.6,
+     "high": 0.91667
+    },
+    "f1": {
+     "value": 0.85106,
+     "low": 0.71111,
+     "high": 0.94737
+    },
+    "auroc": {
+     "value": 0.93103,
+     "low": 0.84416,
+     "high": 0.99195
+    }
+   },
+   "confusion": {
+    "tp": 20,
+    "fp": 6,
+    "tn": 23,
+    "fn": 1
+   },
+   "roc": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0476
+    ],
+    [
+     0.0345,
+     0.0476
+    ],
+    [
+     0.0345,
+     0.5714
+    ],
+    [
+     0.069,
+     0.5714
+    ],
+    [
+     0.069,
+     0.7619
+    ],
+    [
+     0.1034,
+     0.7619
+    ],
+    [
+     0.1034,
+     0.8571
+    ],
+    [
+     0.1379,
+     0.8571
+    ],
+    [
+     0.1379,
+     0.9048
+    ],
+    [
+     0.1724,
+     0.9048
+    ],
+    [
+     0.1724,
+     0.9524
+    ],
+    [
+     0.2759,
+     0.9524
+    ],
+    [
+     0.2759,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "cutoff": "<50%",
+   "positives": 31,
+   "negatives": 19,
+   "metrics": {
+    "accuracy": {
+     "value": 0.82,
+     "low": 0.7,
+     "high": 0.92
+    },
+    "recall": {
+     "value": 0.90323,
+     "low": 0.7931,
+     "high": 1.0
+    },
+    "specificity": {
+     "value": 0.68421,
+     "low": 0.47059,
+     "high": 0.88889
+    },
+    "precision": {
+     "value": 0.82353,
+     "low": 0.68421,
+     "high": 0.9375
+    },
+    "f1": {
+     "value": 0.86154,
+     "low": 0.75758,
+     "high": 0.93939
+    },
+    "auroc": {
+     "value": 0.88625,
+     "low": 0.76279,
+     "high": 0.97793
+    }
+   },
+   "confusion": {
+    "tp": 28,
+    "fp": 6,
+    "tn": 13,
+    "fn": 3
+   },
+   "roc": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0323
+    ],
+    [
+     0.0526,
+     0.0323
+    ],
+    [
+     0.0526,
+     0.6452
+    ],
+    [
+     0.1053,
+     0.6452
+    ],
+    [
+     0.1053,
+     0.6774
+    ],
+    [
+     0.1579,
+     0.6774
+    ],
+    [
+     0.1579,
+     0.871
+    ],
+    [
+     0.3158,
+     0.871
+    ],
+    [
+     0.3158,
+     0.9032
+    ],
+    [
+     0.3684,
+     0.9032
+    ],
+    [
+     0.3684,
+     0.9677
+    ],
+    [
+     0.4211,
+     0.9677
+    ],
+    [
+     0.4211,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "robustness": [
+  {
+   "condition": "original",
+   "lv_dice": 0.9427,
+   "ef_mae": 4.93
+  },
+  {
+   "condition": "half resolution",
+   "lv_dice": 0.943,
+   "ef_mae": 5.1
+  },
+  {
+   "condition": "blur",
+   "lv_dice": 0.9406,
+   "ef_mae": 5.58
+  },
+  {
+   "condition": "speckle noise",
+   "lv_dice": 0.9389,
+   "ef_mae": 5.2
+  },
+  {
+   "condition": "low gain",
+   "lv_dice": 0.9422,
+   "ef_mae": 5.03
+  }
+ ],
+ "notes": [
+  "Official patient-level split; models and settings were chosen on training and validation only; cut-offs are fixed clinical values.",
+  "EF is mapped to the dataset reference scale with a line fitted on training expert masks (the method of disks reads about 8 points high on those masks). Added before test scoring, protocol amendment 1.",
+  "<50% was designated the primary cut-off after validation, before test scoring.",
+  "End-to-end results pick the key frames automatically on half sequences, which is easier than a free-running clip.",
+  "Main results use the dataset's end-diastole and end-systole frames.",
+  "Test patients without a computable EF: 0.",
+  "Single public dataset, dedicated echocardiography, 50 test patients: wide intervals, no external or prospective validation.",
+  "Not validated on conventional convex ultrasound, not the LIFES model of the manuscript, not for clinical use. Non-commercial licence."
+ ]
+}

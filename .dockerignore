@@ -1,0 +1,16 @@
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+**/.venv
+**/.git
+**/*.xlsx
+**/*.docx
+**/*.pt
+**/*.onnx
+**/*.sqlite*
+**/.env*
+work
+web/dist
+docs/qa
+*.zip
+deploy/secrets

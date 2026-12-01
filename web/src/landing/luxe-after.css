@@ -1,0 +1,36 @@
+.colophon { position: relative; display: grid; justify-items: center; gap: 24px; overflow: hidden; padding: 140px 0 130px; text-align: center; background: radial-gradient(70% 55% at 50% 0%, #3a1c1799, transparent 70%), radial-gradient(40% 40% at 50% 100%, #8c65242e, transparent), #070508; border-top: 1px solid #e9c77966; }
+.colophon::before, .colophon::after { content: ''; position: absolute; left: 50%; width: 900px; height: 900px; margin-left: -450px; border: 1px solid #e9c77924; border-radius: 50%; pointer-events: none; }
+.colophon::before { top: -700px; box-shadow: 0 0 0 26px #e9c7790a, 0 0 0 27px #e9c7791f; }
+.colophon::after { bottom: -720px; }
+.colophon h2 { font-size: clamp(3.2rem, 8vw, 8rem); }
+.colophon h2 em { display: block; }
+.colophon > p { max-width: 52ch; padding-inline: 20px; color: #cfc2b8; }
+.frieze { width: 100%; overflow: hidden; border-block: 1px solid #e9c77933; padding: 18px 0; mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); }
+.frieze > div { display: flex; width: max-content; animation: march 60s linear infinite; }
+.frieze.reverse > div { animation-direction: reverse; }
+.frieze p { display: flex; max-width: none; white-space: nowrap; }
+.frieze span { display: inline-flex; align-items: center; font-family: var(--serif); font-style: italic; font-size: clamp(2rem, 4.4vw, 4.2rem); color: #e9ddc8; }
+.frieze.reverse span { color: transparent; -webkit-text-stroke: 1px #e9c779aa; }
+.frieze i { width: 9px; height: 9px; margin: 0 40px; rotate: 45deg; background: var(--foil); box-shadow: 0 0 14px #e9c779; }
+@keyframes march { to { transform: translateX(-50%); } }
+.colophon .cta { margin-top: 22px; }
+
+.after .evidence { color: var(--ivory); color-scheme: dark; padding: 130px clamp(22px, 8vw, 150px); background: radial-gradient(60% 30% at 80% 0%, #3a1c1766, transparent), radial-gradient(50% 30% at 0% 60%, #6a4b1a24, transparent), #09070a; border-top: 1px solid #e9c77955; }
+.after .evidence h2 { font-size: clamp(3rem, 6.4vw, 6.4rem); }
+.after .evidence h2 em { display: block; }
+.after .evidence h3 { font-family: var(--serif); font-weight: 400; font-size: 1.6rem; color: #f8e9c6; }
+.after .evidence p, .after .evidence li, .after .evidence summary, .after .evidence .source-note, .after .evidence .chart-note { color: #cabdb4 !important; }
+.after .evidence-chart { padding: 40px clamp(18px, 3vw, 44px); border: 1px solid transparent; background: linear-gradient(160deg, #170f12, #0a080b) padding-box, var(--edge) border-box; box-shadow: 0 50px 100px -60px #000; }
+.after .segmented { border-color: #e9c77955; }
+.after .segmented button { color: #e5d9cc; min-height: 44px; padding-inline: 18px; }
+.after .segmented button[aria-pressed=true] { background: var(--foil); color: #1a1006; font-weight: 700; }
+.after .evidence-limits { border: 1px solid transparent; background: linear-gradient(150deg, #1c1113, #0b080c) padding-box, var(--edge) border-box; }
+.after .evidence-limits svg { color: #e9c779; }
+.after .evidence-limits li::marker { color: #e9c779; }
+.after .evidence-sources a { border-bottom-color: #e9c77977; color: #eed9a8; }
+
+.footer { position: relative; overflow: hidden; padding-bottom: 300px; background: radial-gradient(80% 60% at 50% 100%, #4a2a1555, transparent 70%), #060508; border-top: 1px solid #e9c77966; }
+.footer::after { content: 'LIFES'; position: absolute; left: 50%; bottom: -.16em; translate: -50% 0; font-family: var(--serif); font-size: min(27vw, 430px); line-height: 1; letter-spacing: .06em; background: var(--foil); background-clip: text; -webkit-background-clip: text; color: transparent; opacity: .55; pointer-events: none; }
+.footer-mark { font-size: 3.4rem; letter-spacing: .12em; }
+@media (max-width: 899px) { .colophon { padding: 90px 0; } .frieze i { margin: 0 20px; } .footer { padding-bottom: 150px; } .after .evidence { padding-block: 80px; } }
+@media (prefers-reduced-motion: reduce) { .frieze > div { animation: none; flex-wrap: wrap; width: 100%; } .frieze p { flex-wrap: wrap; justify-content: center; white-space: normal; } .frieze p + p { display: none; } }

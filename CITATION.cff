@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this software as below."
+title: "LIFES Studio, open research software for left ventricular segmentation and ejection fraction estimation"
+type: software
+authors:
+  - family-names: "Liastuti"
+    given-names: "Lies Dina"
+    orcid: "https://orcid.org/0000-0002-0489-3665"
+    email: "liesdinaliastuti@gmail.com"
+    affiliation: "Faculty of Medicine, Universitas Indonesia, Jakarta, Indonesia"
+  - family-names: "Suwana"
+    given-names: "Averina Geffanie"
+    orcid: "https://orcid.org/0000-0002-8514-7196"
+    email: "averinasuwana8@gmail.com"
+    affiliation: "Faculty of Medicine, Universitas Indonesia, Jakarta, Indonesia"
+  - family-names: "Rafi"
+    given-names: "Muhammad Allam"
+    orcid: "https://orcid.org/0009-0000-3771-4486"
+    email: "rafiallam865@gmail.com"
+    affiliation: "Faculty of Medicine, Universitas Indonesia, Jakarta, Indonesia"
+license: MIT
+repository-code: "https://github.com/sharing-123/lifes-studio"
+date-released: "2026-12-01"
