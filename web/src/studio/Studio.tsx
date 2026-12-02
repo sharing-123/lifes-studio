@@ -55,7 +55,7 @@ export default function Studio() {
 
   return <div className="studio">
     <header className="studio-head">
-      <div><h1>{t('Skrining gagal jantung berbantuan AI', 'AI-assisted heart failure screening')}</h1><p>Repurposing Conventional Primary Care Ultrasound for AI-Assisted Heart Failure Screening</p></div>
+      <div><h1>{t('Analisis ekokardiografi apikal', 'Apical echocardiography analysis')}</h1><p>{t('Ruang riset fraksi ejeksi', 'Ejection fraction research room')}</p></div>
       <div className="health" aria-label={t('Status layanan', 'Service status')}>
         {status(t('Basis data', 'Database'), s.health?.database === 'ready')}{status('LIFES-CAMUS', s.health?.cardiac_model?.available)}{status('EchoNet', s.health?.research_model.available)}{status('LIFES', s.health?.model.available)}
       </div>
