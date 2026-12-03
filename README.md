@@ -13,7 +13,7 @@
 
 <p align="center"><em>Open research software for left ventricular segmentation, ejection fraction estimation and annotated reporting from apical echocardiography</em></p>
 
-<p align="center">Lies Dina Liastuti<sup>1,2,3</sup> (corresponding author), Averina Geffanie Suwana<sup>1,2</sup> and Muhammad Allam Rafi<sup>1</sup></p>
+<p align="center">Lies Dina Liastuti<sup>1,2,3</sup> (corresponding author), Muhammad Allam Rafi<sup>1</sup> and Averina Geffanie Suwana<sup>1,2</sup></p>
 
 <p align="center"><sub>Lies Dina Liastuti and Averina Geffanie Suwana contributed equally to this work.</sub></p>
 
@@ -30,8 +30,8 @@
 | Author | ORCID | Email |
 |:---:|:---:|:---:|
 | Lies Dina Liastuti | [0000-0002-0489-3665](https://orcid.org/0000-0002-0489-3665) | [liesdinaliastuti@gmail.com](mailto:liesdinaliastuti@gmail.com) |
-| Averina Geffanie Suwana | [0000-0002-8514-7196](https://orcid.org/0000-0002-8514-7196) | [averinasuwana8@gmail.com](mailto:averinasuwana8@gmail.com) |
 | Muhammad Allam Rafi | [0009-0000-3771-4486](https://orcid.org/0009-0000-3771-4486) | [rafiallam865@gmail.com](mailto:rafiallam865@gmail.com) |
+| Averina Geffanie Suwana | [0000-0002-8514-7196](https://orcid.org/0000-0002-8514-7196) | [averinasuwana8@gmail.com](mailto:averinasuwana8@gmail.com) |
 
 </div>
 
