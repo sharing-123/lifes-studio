@@ -134,6 +134,8 @@ python -m uvicorn server.api:app --port 8010
 
 Then open `http://127.0.0.1:8010`. A container setup with PostgreSQL starts with `docker compose up --build` after `POSTGRES_PASSWORD` has been set.
 
+The frozen apical four chamber code used in the external evaluation, with the second stage and the SHA-256 list, is in [external_evaluation](external_evaluation). Its weights are in the [a4c-weights-1.0 release](https://github.com/sharing-123/lifes-studio/releases/tag/a4c-weights-1.0) under CC BY-NC-SA 4.0. EchoNet-Dynamic data are not included and must be obtained from their custodian.
+
 Model weights are not stored in this repository. They derive from a dataset with a non-commercial licence and can be reproduced with the training scripts. Without them the atlas and annotation tools work and the cardiac model reports that it is unavailable.
 
 ```bash
